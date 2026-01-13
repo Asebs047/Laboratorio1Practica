@@ -19,7 +19,7 @@
                 <div class="col-md-6 col-lg-5">
                     <div id="login-box" class="border rounded p-4 bg-light">
 
-                        <form id="login-form" action="" method="post">
+                        <form id="login-form" action="/pages/agenda.html">
                             <h3 class="text-center text-info mb-4">Iniciar Sesión</h3>
 
                             <div class="form-group">
@@ -42,27 +42,10 @@
                                 >
                             </div>
 
-                            <div class="form-group form-check">
-                                <input
-                                    type="checkbox"
-                                    id="showPassword"
-                                    class="form-check-input"
-                                >
-                                <label
-                                    for="showPassword"
-                                    class="form-check-label"
-                                >
-                                    Mostrar contraseña
-                                </label>
-                            </div>
-
                             <div class="form-group text-center">
-                                <!-- Botón original -->
-                                <a href="#">
-                                    <button class="btn btn-info">
-                                        Ingresar
-                                    </button>
-                                </a>
+                                <button type="submit" class="btn btn-info">
+                                    Ingresar
+                                </button>
                             </div>
 
                         </form>
@@ -72,11 +55,6 @@
             </div>
         </div>
     </div>
-
-    <script>
-        showPassword.onchange = () =>
-            password.type = showPassword.checked ? "text" : "password";
-    </script>
 
 </body>
 </html>
