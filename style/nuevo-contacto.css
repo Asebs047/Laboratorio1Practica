@@ -1,0 +1,65 @@
+body {
+    background-color: #EFE7DA;
+}
+
+.form-card {
+    background-color: #E6B17E;
+    border: 2px solid #1F3A5F;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(31, 58, 95, 0.35);
+}
+
+.form-card h2 {
+    color: #1F3A5F;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-label {
+    color: #1F3A5F;
+    font-weight: 600;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1.5px solid #1F3A5F;
+}
+
+.form-control:focus {
+    border-color: #C97C5D;
+    box-shadow: 0 0 0 0.2rem rgba(201, 124, 93, 0.25);
+}
+
+.btn-guardar {
+    background-color: #1F3A5F;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-guardar:hover {
+    background-color: #3E5C76;
+    transform: scale(1.03);
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    transition: all 0.7s ease;
+}

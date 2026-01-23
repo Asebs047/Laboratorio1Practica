@@ -1,20 +1,63 @@
 body {
-  margin: 0;
-  padding: 0;
-  background-color: #EFE6D8;
-  height: 100vh;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #EFE7DA; 
+    font-family: Arial, sans-serif;
 }
-#login .container #login-row #login-column #login-box {
-  margin-top: 120px;
-  max-width: 600px;
-  height: 320px;
-  border: 1px solid #9C9C9C;
-  background-color: #EAEAEA;
+
+#login {
+    min-height: 100vh;
 }
-#login .container #login-row #login-column #login-box #login-form {
-  padding: 20px;
+
+#login h3 {
+    color: #1F3A5F;
+    font-weight: 700;
 }
-#login .container #login-row #login-column #login-box #login-form #register-link {
-  margin-top: -85px;
+
+#login-box {
+    background-color: #E6B17E; 
+    border-radius: 12px;
+    border: 2px solid #1F3A5F;
+    box-shadow: 0 10px 25px rgba(31, 58, 95, 0.3);
+    animation: fadeIn 0.8s ease-out;
 }
- 
+
+#login-box h3 {
+    color: #1F3A5F;
+    font-weight: 700;
+}
+
+#login-box label {
+    font-weight: 600;
+    color: #1F3A5F;
+}
+
+#login-box .form-control {
+    border-radius: 8px;
+    border: 1.5px solid #1F3A5F;
+}
+
+#login-box .btn-info {
+    background-color: #1F3A5F;
+    border: none;
+    font-weight: 600;
+    padding: 10px 30px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#login-box .btn-info:hover {
+    background-color: #3E5C76;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
