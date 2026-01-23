@@ -1,0 +1,63 @@
+/* Fondo general */
+body {
+    background-color: #EFE7DA; /* beige claro para contraste */
+}
+
+/* Tarjetas de contacto */
+.card {
+    background-color: #E6B17E; /* más saturado que antes */
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.2s;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 2px solid #1F3A5F;
+}
+
+/* Hover fuerte */
+.card:hover {
+    background-color: #C97C5D;
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(31, 58, 95, 0.4);
+}
+
+/* Avatar */
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #1F3A5F;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    border: 2px solid #FFFFFF;
+}
+
+/* Texto */
+.card h5 {
+    color: #1F3A5F;
+    font-weight: 700;
+}
+
+.card p {
+    color: #1F3A5F;
+    font-weight: 500;
+}
+
+.card small {
+    color: #3E5C76;
+}
+
+/* Animación de entrada */
+.fade-in {
+    opacity: 0;
+    transform: scale(0.85) translateY(40px);
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+    transition: opacity 0.7s ease-out,
+                transform 0.7s cubic-bezier(.25,.8,.25,1);
+}
